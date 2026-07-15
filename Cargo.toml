@@ -1,0 +1,8 @@
+[package]
+name = "varint-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["ovchic-1"]
+description = "Unsigned varint codec with streaming decode support"
+
+[dependencies]
